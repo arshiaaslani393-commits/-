@@ -1,0 +1,6 @@
+{
+  "name": "اونو ضرب",
+  "description": "بازی کارتی اونو با چالش جدول ضرب ۱ تا ۱۰ علیه ربات‌های هوشمند",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
